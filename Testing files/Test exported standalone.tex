@@ -1,0 +1,108 @@
+\documentclass{article}
+\usepackage[svgnames]{xcolor}
+\usepackage{tikz}
+\usepackage[papersize={595bp,842bp},scale=1,margin=0pt]{geometry}
+\tikzset{
+  ipe text node/.style={inner sep=0pt, outer sep=0pt},
+  ipe mark/.style={inner sep=0pt, outer sep=0pt},
+  ipe mark circle/.style={ipe mark, circle, draw},
+  ipe mark disk/.style={ipe mark, circle, draw, fill},
+  ipe mark fdisk/.style={ipe mark, circle, draw, fill},
+  ipe mark box/.style={ipe mark, rectangle, draw},
+  ipe mark square/.style={ipe mark, rectangle, draw, fill},
+  ipe mark fsquare/.style={ipe mark, rectangle, draw, fill},
+  ipe mark cross/.style={draw},
+  ipe pen normal/.style={line width=0.8bp},
+  ipe pen heavier/.style={line width=1.2bp},
+  ipe pen fat/.style={line width=1.6bp},
+  ipe pen ultrafat/.style={line width=2bp}
+}
+\begin{document}
+\thispagestyle{empty}
+\noindent
+% Simple TikZ export warning: some colors were approximated roughly by nearest xcolor svgnames (max RGB distance 0.184).
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1bp, y=1bp]
+  \draw[ipe pen normal, ->]
+    (64, 768)
+    -- (192, 768);
+  \draw[ipe pen heavier, dash pattern=on 1bp off 3bp, <-]
+    (64, 736)
+    -- (192, 736);
+  \draw[ipe pen fat, dash pattern=on 4bp off 4bp]
+    (64, 704)
+    -- (192, 704);
+  \draw[ipe pen ultrafat, dash pattern=on 4bp off 2bp on 1bp off 2bp]
+    (64, 672)
+    -- (192, 672);
+  \draw[ipe pen normal]
+    (64, 640)
+    -- (192, 640);
+  \filldraw[ipe pen normal, fill=LightGreen]
+    (240, 768)
+    -- (240, 640)
+    -- (368, 640)
+    -- (368, 768)
+    -- cycle;
+  \fill[fill=Gold]
+    (402.745, 704)
+    -- (448, 658.745)
+    -- (493.255, 704)
+    -- (448, 749.255)
+    -- cycle;
+  \draw[draw=DarkOrange, ipe pen fat]
+    (136, 581.333)
+    .. controls (154.667, 586.667) and (181.333, 581.333) .. (197.333, 560)
+    .. controls (213.333, 538.667) and (218.667, 501.333) .. (192, 477.333)
+    .. controls (165.333, 453.333) and (106.667, 442.667) .. (85.333, 456)
+    .. controls (64, 469.333) and (80, 506.667) .. (93.333, 533.333)
+    .. controls (106.667, 560) and (117.333, 576) .. (136, 581.333)
+    -- cycle;
+  \filldraw[draw=DarkOrange, ipe pen ultrafat, dash pattern=on 4bp off 2bp on 1bp off 2bp on 1bp off 2bp, fill=LightCyan]
+    (384, 576)
+    -- (464, 576)
+    -- (464, 448)
+    -- (384, 448)
+    -- cycle;
+  \filldraw[ipe pen normal, fill=GreenYellow, opacity=0.5]
+    (106.667, 344) ellipse[x radius=42.667bp, y radius=40bp];
+  \filldraw[ipe pen normal, fill=Chocolate, opacity=0.5]
+    (149.333, 344) ellipse[x radius=42.667bp, y radius=40bp];
+  \node[ipe mark circle, minimum size=3bp] at (320, 384) {};
+  \node[ipe mark disk, minimum size=3bp] at (352, 384) {};
+  \node[ipe mark fdisk, minimum size=3bp, fill=white] at (384, 384) {};
+  \node[ipe mark box, minimum size=3bp] at (416, 384) {};
+  \node[ipe mark square, minimum size=3bp] at (448, 384) {};
+  \node[ipe mark fsquare, minimum size=3bp, fill=white] at (480, 384) {};
+  \draw[ipe mark cross] (510.5, 382.5) -- (513.5, 385.5) (510.5, 385.5) -- (513.5, 382.5);
+  \node[ipe mark circle, minimum size=5bp] at (320, 352) {};
+  \node[ipe mark disk, minimum size=5bp] at (352, 352) {};
+  \node[ipe mark fdisk, minimum size=5bp, fill=white] at (384, 352) {};
+  \node[ipe mark box, minimum size=5bp] at (416, 352) {};
+  \node[ipe mark square, minimum size=5bp] at (448, 352) {};
+  \node[ipe mark fsquare, minimum size=5bp, fill=white] at (480, 352) {};
+  \draw[ipe mark cross] (509.5, 349.5) -- (514.5, 354.5) (509.5, 354.5) -- (514.5, 349.5);
+  \node[ipe mark circle, minimum size=2bp] at (320, 320) {};
+  \node[ipe mark disk, minimum size=2bp] at (352, 320) {};
+  \node[ipe mark fdisk, minimum size=2bp, fill=white] at (384, 320) {};
+  \node[ipe mark box, minimum size=2bp] at (416, 320) {};
+  \node[ipe mark square, minimum size=2bp] at (448, 320) {};
+  \node[ipe mark fsquare, minimum size=2bp, fill=white] at (480, 320) {};
+  \draw[ipe mark cross] (511, 319) -- (513, 321) (511, 321) -- (513, 319);
+  \node[ipe mark circle, minimum size=1.1bp] at (320, 288) {};
+  \node[ipe mark disk, minimum size=1.1bp] at (352, 288) {};
+  \node[ipe mark fdisk, minimum size=1.1bp, fill=white] at (384, 288) {};
+  \node[ipe mark box, minimum size=1.1bp] at (416, 288) {};
+  \node[ipe mark square, minimum size=1.1bp] at (448, 288) {};
+  \node[ipe mark fsquare, minimum size=1.1bp, fill=white] at (480, 288) {};
+  \draw[ipe mark cross] (511.45, 287.45) -- (512.55, 288.55) (511.45, 288.55) -- (512.55, 287.45);
+  \node[ipe text node, anchor=base west] at (272, 384) {normal};
+  \node[ipe text node, anchor=base west, font=\large] at (272, 352) {large};
+  \node[ipe text node, anchor=base west, font=\small] at (272, 320) {small};
+  \node[ipe text node, anchor=base west, font=\tiny] at (272, 288) {tiny};
+  \node[ipe text node, anchor=base west] at (416, 784) {scaled and rotated};
+  \node[ipe text node, anchor=base west] at (288, 528) {sheared};
+\end{tikzpicture}
+\end{figure}
+\end{document}

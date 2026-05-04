@@ -1,0 +1,87 @@
+\definecolor{ipeLightgreen}{rgb}{0.565,0.933,0.565}
+\definecolor{ipeGold}{rgb}{1,0.843,0}
+\definecolor{ipeDarkorange}{rgb}{1,0.549,0}
+\definecolor{ipeLightcyan}{rgb}{0.878,1,1}
+\definecolor{ipeColor5}{rgb}{0.694,0.904,0.341}
+\definecolor{ipeColor6}{rgb}{0.88,0.311,0.157}
+\begin{tikzpicture}[x=1bp, y=1bp]
+  \draw[->]
+    (64, 768)
+    -- (192, 768);
+  \draw[line width=0.8bp, dash pattern=on 1bp off 3bp, <-]
+    (64, 736)
+    -- (192, 736);
+  \draw[line width=1.2bp, dash pattern=on 4bp off 4bp]
+    (64, 704)
+    -- (192, 704);
+  \draw[line width=2bp, dash pattern=on 4bp off 2bp on 1bp off 2bp]
+    (64, 672)
+    -- (192, 672);
+  \draw
+    (64, 640)
+    -- (192, 640);
+  \filldraw[fill=ipeLightgreen, shift={(-16, 0)}]
+    (256, 768)
+    -- (256, 640)
+    -- (384, 640)
+    -- (384, 768)
+    -- cycle;
+  \fill[fill=ipeGold, shift={(583.765, 341.961)}, rotate=45, scale=0.5]
+    (256, 768)
+    -- (256, 640)
+    -- (384, 640)
+    -- (384, 768)
+    -- cycle;
+  \draw[draw=ipeDarkorange, line width=1.2bp]
+    (136, 581.333)
+    .. controls (154.667, 586.667) and (181.333, 581.333) .. (197.333, 560)
+    .. controls (213.333, 538.667) and (218.667, 501.333) .. (192, 477.333)
+    .. controls (165.333, 453.333) and (106.667, 442.667) .. (85.333, 456)
+    .. controls (64, 469.333) and (80, 506.667) .. (93.333, 533.333)
+    .. controls (106.667, 560) and (117.333, 576) .. (136, 581.333)
+    -- cycle;
+  \filldraw[draw=ipeDarkorange, line width=2bp, dash pattern=on 4bp off 2bp on 1bp off 2bp on 1bp off 2bp, fill=ipeLightcyan, shift={(-336, 0)}, cm={1,0,0.75,1,(0,0)}]
+    (288, 576)
+    -- (368, 576)
+    -- (464, 448)
+    -- (384, 448)
+    -- cycle;
+  \filldraw[fill=ipeColor5, opacity=0.5, shift={(21.333, 144)}, xscale=0.6667, yscale=0.625]
+    (128, 320) circle[radius=64bp];
+  \filldraw[fill=ipeColor6, opacity=0.5, shift={(-21.333, 144)}, xscale=0.6667, yscale=0.625]
+    (256, 320) circle[radius=64bp];
+  \node[inner sep=0pt, outer sep=0pt, minimum size=3bp, circle, draw] at (320, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=3bp, circle, draw, fill] at (352, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=3bp, circle, draw, fill=white] at (384, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=3bp, rectangle, draw] at (416, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=3bp, rectangle, draw, fill] at (448, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=3bp, rectangle, draw, fill=white] at (480, 384) {};
+  \draw[draw] (510.5, 382.5) -- (513.5, 385.5) (510.5, 385.5) -- (513.5, 382.5);
+  \node[inner sep=0pt, outer sep=0pt, minimum size=5bp, circle, draw, shift={(0, -32)}] at (320, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=5bp, circle, draw, fill, shift={(0, -32)}] at (352, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=5bp, circle, draw, fill=white, shift={(0, -32)}] at (384, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=5bp, rectangle, draw, shift={(0, -32)}] at (416, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=5bp, rectangle, draw, fill, shift={(0, -32)}] at (448, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=5bp, rectangle, draw, fill=white, shift={(0, -32)}] at (480, 384) {};
+  \draw[draw, shift={(0, -32)}] (509.5, 381.5) -- (514.5, 386.5) (509.5, 386.5) -- (514.5, 381.5);
+  \node[inner sep=0pt, outer sep=0pt, minimum size=2bp, circle, draw, shift={(0, -64)}] at (320, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=2bp, circle, draw, fill, shift={(0, -64)}] at (352, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=2bp, circle, draw, fill=white, shift={(0, -64)}] at (384, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=2bp, rectangle, draw, shift={(0, -64)}] at (416, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=2bp, rectangle, draw, fill, shift={(0, -64)}] at (448, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=2bp, rectangle, draw, fill=white, shift={(0, -64)}] at (480, 384) {};
+  \draw[draw, shift={(0, -64)}] (511, 383) -- (513, 385) (511, 385) -- (513, 383);
+  \node[inner sep=0pt, outer sep=0pt, minimum size=1.1bp, circle, draw, shift={(0, -96)}] at (320, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=1.1bp, circle, draw, fill, shift={(0, -96)}] at (352, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=1.1bp, circle, draw, fill=white, shift={(0, -96)}] at (384, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=1.1bp, rectangle, draw, shift={(0, -96)}] at (416, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=1.1bp, rectangle, draw, fill, shift={(0, -96)}] at (448, 384) {};
+  \node[inner sep=0pt, outer sep=0pt, minimum size=1.1bp, rectangle, draw, fill=white, shift={(0, -96)}] at (480, 384) {};
+  \draw[draw, shift={(0, -96)}] (511.45, 383.45) -- (512.55, 384.55) (511.45, 384.55) -- (512.55, 383.45);
+  \node[anchor=base west, inner sep=0pt, outer sep=0pt] at (272, 384) {normal};
+  \node[anchor=base west, inner sep=0pt, outer sep=0pt, font=\large] at (272, 352) {large};
+  \node[anchor=base west, inner sep=0pt, outer sep=0pt, font=\small] at (272, 320) {small};
+  \node[anchor=base west, inner sep=0pt, outer sep=0pt, font=\tiny] at (272, 288) {tiny};
+  \node[anchor=base west, inner sep=0pt, outer sep=0pt] at (416, 784) {scaled and rotated};
+  \node[anchor=base west, inner sep=0pt, outer sep=0pt] at (288, 528) {sheared};
+\end{tikzpicture}
